@@ -1,0 +1,34 @@
+{
+  "skills": [
+    {
+      "name": "token_analysis",
+      "description": "Honeypot & rug detection",
+      "triggers": ["is this safe", "check contract", "rug", "honeypot", "scam", "token check"],
+      "action": "analyze_token"
+    },
+    {
+      "name": "wallet_intel",
+      "description": "Wallet behavior analysis",
+      "triggers": ["check wallet", "whale", "wallet analysis", "who holds", "top holders"],
+      "action": "analyze_wallet"
+    },
+    {
+      "name": "gas_optimizer",
+      "description": "Gas optimization tips",
+      "triggers": ["gas fee", "cheap gas", "gas price", "low gas", "gas optimization"],
+      "action": "optimize_gas"
+    },
+    {
+      "name": "defi_alpha",
+      "description": "DeFi strategy alpha",
+      "triggers": ["farm", "yield", "LP", "liquidity", "APY", "APR", "staking", "defi"],
+      "action": "get_defi_alpha"
+    },
+    {
+      "name": "nft_mint",
+      "description": "NFT minting strategies",
+      "triggers": ["mint", "free mint", "nft drop", "whitelist", "allowlist", "nft launch"],
+      "action": "nft_strategy"
+    }
+  ]
+}
